@@ -1,0 +1,15 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "url": "https://wallabag.it/en/features/",
+      "title": "Wallabag Features",
+      "source": "wallabag.it",
+      "summary": "Wallabag is a self-hosted read-it-later app that extracts article content for comfortable reading. Features include mobile apps (iOS/Android), browser extensions (Chrome/Firefox), offline reading, search & tagging, annotation/highlighting, and export to PDF/ePUB/Kindle formats. Fully self-hosted so your data stays yours.",
+      "tags": ["productivity", "tools", "self-hosted"],
+      "savedAt": "2026-02-10T08:50:00-05:00",
+      "read": false
+    }
+  ],
+  "lastUpdated": "2026-02-10T08:50:00-05:00"
+}
