@@ -1,11 +1,21 @@
 {
   "articles": [
     {
+      "id": "4",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1179.pdf",
+      "title": "Stablecoins vs. Tokenized Deposits: The Narrow Banking Debate Revisited",
+      "source": "NY Fed Staff Report",
+      "summary": "NY Fed research paper by Xuesong Huang & Todd Keister (Feb 2026) examining the regulatory and economic tradeoffs between stablecoins and tokenized bank deposits. Revisits the 'narrow banking' debate in the context of digital currencies — whether payment instruments should be fully backed by safe assets vs. fractional reserve banking. Highly relevant to crypto regulation and CBDC discussions.",
+      "tags": ["finance", "crypto", "stablecoins", "banking", "fed-research", "regulation"],
+      "savedAt": "2026-02-10T17:46:00-05:00",
+      "read": false
+    },
+    {
       "id": "3",
       "url": "https://taggart-tech.com/wireguard/",
       "title": "Your Private Wireguard Network from Scratch",
       "source": "taggart-tech.com",
-      "summary": "A guide to building your own WireGuard VPN without relying on third-party services like Tailscale. Covers setting up a cloud 'lighthouse' server as a central connection point, peer authentication via asymmetric keys, and network topology design. Emphasizes self-hosting in an era where cloud services pose privacy risks. Acknowledges the tradeoff: using a lighthouse means traffic routes through it, unlike Tailscale's peer-to-peer approach.",
+      "summary": "A guide to building your own WireGuard VPN without relying on third-party services like Tailscale. Covers setting up a cloud 'lighthouse' server as a central connection point, peer authentication via asymmetric keys, and network topology design. Emphasizes self-hosting in an era where cloud services pose privacy risks.",
       "tags": ["networking", "security", "self-hosted", "vpn", "wireguard"],
       "savedAt": "2026-02-10T12:42:00-05:00",
       "read": false
@@ -15,7 +25,7 @@
       "url": "https://news.ycombinator.com/item?id=46893970",
       "title": "OpenClaw is what Apple Intelligence should have been (HN Discussion)",
       "source": "Hacker News",
-      "summary": "HN discussion about OpenClaw vs Apple Intelligence. Key points: Apple likely delayed agentic AI due to prompt injection risks — can't ship insecure systems at 2.5B device scale. Speculation that Apple's version may ship in iOS 26.4 beta. Comments note Apple typically waits for others to prove concepts before making polished versions. Some defend Apple's caution given the 'Tesla driving into fire trucks' risk at scale.",
+      "summary": "HN discussion about OpenClaw vs Apple Intelligence. Apple likely delayed agentic AI due to prompt injection risks at 2.5B device scale. Speculation that Apple's version may ship in iOS 26.4 beta.",
       "tags": ["ai", "apple", "openclaw", "discussion"],
       "savedAt": "2026-02-10T12:42:00-05:00",
       "read": false
@@ -25,11 +35,11 @@
       "url": "https://wallabag.it/en/features/",
       "title": "Wallabag Features",
       "source": "wallabag.it",
-      "summary": "Wallabag is a self-hosted read-it-later app that extracts article content for comfortable reading. Features include mobile apps (iOS/Android), browser extensions (Chrome/Firefox), offline reading, search & tagging, annotation/highlighting, and export to PDF/ePUB/Kindle formats. Fully self-hosted so your data stays yours.",
+      "summary": "Wallabag is a self-hosted read-it-later app. Features: mobile apps, browser extensions, offline reading, tagging, annotations, and export to PDF/ePUB/Kindle.",
       "tags": ["productivity", "tools", "self-hosted"],
       "savedAt": "2026-02-10T08:50:00-05:00",
       "read": false
     }
   ],
-  "lastUpdated": "2026-02-10T12:42:00-05:00"
+  "lastUpdated": "2026-02-10T17:46:00-05:00"
 }
